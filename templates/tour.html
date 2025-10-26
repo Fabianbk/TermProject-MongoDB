@@ -11,7 +11,7 @@
     <link rel="stylesheet" href="/css/style.css" />
     <link rel="shortcut icon" type="image/png" href="img/favicon.png" />
 
-    <title>Natours | The Park Camper Tour</title>
+    <title>Natours | {%name%}</title>
 
     <script src="https://api.mapbox.com/mapbox-gl-js/v0.50.0/mapbox-gl.js"></script>
     <link
@@ -55,10 +55,7 @@
     <section class="section-header">
       <div class="heading-box">
         <h1 class="heading-primary">
-          <span
-            >The Park <br />
-            Camper Tour</span
-          >
+          <span>{%name%}</span>
         </h1>
         <div class="heading-box__group">
           <div class="heading-box__detail">
@@ -87,28 +84,28 @@
                 <use xlink:href="img/icons.svg#icon-calendar"></use>
               </svg>
               <span class="overview-box__label">Next date</span>
-              <span class="overview-box__text">August 2021</span>
+              <span class="overview-box__text">{%startDates%}</span>
             </div>
             <div class="overview-box__detail">
               <svg class="overview-box__icon">
                 <use xlink:href="img/icons.svg#icon-trending-up"></use>
               </svg>
               <span class="overview-box__label">Difficulty</span>
-              <span class="overview-box__text">Medium</span>
+              <span class="overview-box__text">{%difficulty%}</span>
             </div>
             <div class="overview-box__detail">
               <svg class="overview-box__icon">
                 <use xlink:href="img/icons.svg#icon-user"></use>
               </svg>
               <span class="overview-box__label">Participants</span>
-              <span class="overview-box__text">10 people</span>
+              <span class="overview-box__text">{%maxGroupSize%} people</span>
             </div>
             <div class="overview-box__detail">
               <svg class="overview-box__icon">
                 <use xlink:href="img/icons.svg#icon-star"></use>
               </svg>
               <span class="overview-box__label">Rating</span>
-              <span class="overview-box__text">4.9 / 5</span>
+              <span class="overview-box__text">{%ratingsAverage%} / 5</span>
             </div>
           </div>
 
@@ -144,20 +141,9 @@
       </div>
 
       <div class="description-box">
-        <h2 class="heading-secondary ma-bt-lg">About the park camper tour</h2>
+        <h2 class="heading-secondary ma-bt-lg">About {%name%}</h2>
         <p class="description__text">
-          Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
-          eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad
-          minim veniam, quis nostrud exercitation ullamco laboris nisi ut
-          aliquip ex ea commodo consequat. Duis aute irure dolor in
-          reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
-          pariatur.
-        </p>
-        <p class="description__text">
-          Duis aute irure dolor in reprehenderit in voluptate velit esse cillum
-          dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
-          proident, sunt in culpa qui officia deserunt mollit anim id est
-          laborum!
+          {%description%}
         </p>
       </div>
     </section>

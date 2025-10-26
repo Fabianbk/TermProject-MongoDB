@@ -37,6 +37,7 @@ const replaceTemplate = (temp, tour) => {
   output = output.replace(/{%summary%}/g, tour.summary);
   output = output.replace(/{%ratingsAverage%}/g, tour.ratingsAverage);
   output = output.replace(/{%ratingsQuantity%}/g, tour.ratingsQuantity);
+  output = output.replace(/{%description%}/g, tour.description);
   output = output.replace(/{%maxGroupSize%}/g, tour.maxGroupSize);
   output = output.replace(
     /{%startDates%}/g,
